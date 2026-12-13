@@ -1,0 +1,55 @@
+# Python bytecode 與快取
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虛擬環境
+.venv/
+venv/
+env/
+ENV/
+
+# 打包與建置產物
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# 測試與覆蓋率產物
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# 型別檢查與 lint 快取
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 環境變數與金鑰（切勿 commit）
+.env
+.env.*
+!.env.example
+
+# 行情快取與本機資料檔（不入庫）
+data/
+*.csv
+!tests/fixtures/*.csv
+
+# 回測輸出與日誌
+results/
+output/
+logs/
+*.log
+
+# 作業系統與編輯器產物
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
