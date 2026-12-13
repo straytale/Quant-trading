@@ -36,9 +36,15 @@ htmlcov/
 .env.*
 !.env.example
 
-# 行情快取與本機資料檔（不入庫）
-data/
+# 行情快取與本機資料檔（不入庫；data/ 下的範例檔除外）
+data/*
+!data/sample.csv
+!data/holdings.csv
+!data/prices.csv
 *.csv
+!data/sample.csv
+!data/holdings.csv
+!data/prices.csv
 !tests/fixtures/*.csv
 
 # 回測輸出與日誌
